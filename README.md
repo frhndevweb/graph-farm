@@ -62,7 +62,7 @@ Graph Farm was designed with minimalism, predictability, and fault-tolerance in 
 |:---|---:|:---|:---|
 | Farm 1 | 1203 | 2026-12-07 15:48:24 WIB | `farm1-2.log` |
 | Farm 2 | 1292 | 2026-12-08 06:21:20 WIB | `farm2-2.log` |
-| Farm 3 | 1047 | 2026-12-07 23:06:05 WIB | `farm3-2.log` |
+| Farm 3 | 1048 | 2026-12-08 11:58:13 WIB | `farm3-2.log` |
 | Farm 4 | 1460 | 2026-12-08 04:04:46 WIB | `farm4-2.log` |
 | Farm 5 | 1046 | 2026-12-08 05:10:15 WIB | `farm5-2.log` |
 | Farm 6 | 1212 | 2026-12-08 07:03:59 WIB | `farm6-2.log` |
