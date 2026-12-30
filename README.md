@@ -52,9 +52,9 @@ Graph Farm was designed with minimalism, predictability, and fault-tolerance in 
 
 | Metric | Current Value |
 |:---|:---|
-| **Last Synchronized** | **2026-12-31 06:11:42 WIB** |
+| **Last Synchronized** | **2026-12-31 06:21:53 WIB** |
 | **Active Timezone** | **Asia/Jakarta (WIB)** |
-| **Total Farm Commits** | **12938** |
+| **Total Farm Commits** | **12939** |
 
 #### Per-Farm Performance Summary
 
@@ -67,7 +67,7 @@ Graph Farm was designed with minimalism, predictability, and fault-tolerance in 
 | Farm 5 | 1096 | 2026-12-31 06:11:42 WIB | `farm5-2.log` |
 | Farm 6 | 1287 | 2026-12-31 05:29:02 WIB | `farm6-2.log` |
 | Farm 7 | 1329 | 2026-12-31 06:01:47 WIB | `farm7-2.log` |
-| Farm 8 | 1252 | 2026-12-31 00:59:45 WIB | `farm8-2.log` |
+| Farm 8 | 1253 | 2026-12-31 06:21:53 WIB | `farm8-2.log` |
 | Farm 9 | 1457 | 2026-12-31 03:57:34 WIB | `farm9-2.log` |
 | Farm 10 | 1249 | 2026-12-31 03:47:33 WIB | `farm10-2.log` |
 
